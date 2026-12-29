@@ -19,6 +19,12 @@ Before using the aem-boilerplate, we recommend you to go through the documentati
 npm i
 ```
 
+## Header and footer content
+
+The header loads the `/nav` fragment by default. Its first section contains the brand or logo, the second section contains navigation lists (nested lists become multi-level dropdowns), and the third section contains optional utility links. Add a link labeled “Login” to use a custom login destination; otherwise the header links to `/login`. Search submits a GET request to `/search?q=...`, so provide a search page at `/search`.
+
+The footer loads the `/footer` fragment by default and preserves its authored content. If About us or Contact us links are not authored there, the footer supplies links to `/about` and `/contact`. Add those pages or author links to the appropriate destinations. The footer also provides page-sharing links for Facebook, LinkedIn, and X, and displays an authored copyright line or a current-year fallback.
+
 ## Linting
 
 ```sh
